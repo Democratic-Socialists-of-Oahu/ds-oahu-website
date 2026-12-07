@@ -1,5 +1,5 @@
 <svelte:head>
-	<script src="https://your-site.solidarity.tech/embed/v1.js" async></script>
+	<script src="https://democratic-socialists-of-america.solidarity.tech/embed/v1.js" async></script>
 </svelte:head>
 
 <h3 style="text-align: left; padding-top: 20px;">
@@ -14,7 +14,7 @@
 </h5>
 
 <h3 style="text-align: left; padding-top: 20px;">
-	<a href="https://actionnetwork.org/campaigns/welcome-to-dso/" target="_blank" class="text-blue-600 no-underline hover:underline"
+	<a href="https://democratic-socialists-of-america.solidarity.tech/dso-welcome-calls-and-events" target="_blank" class="text-blue-600 no-underline hover:underline"
 		>Join our next welcome call! Click for information.</a
 	>
 </h3>
