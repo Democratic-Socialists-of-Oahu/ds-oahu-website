@@ -25,7 +25,7 @@
 
 <iframe
 	data-st-embed
-	src="https://democratic-socialists-of-america.solidarity.tech/join-dso-request-1on1"
+	src="https://democratic-socialists-of-america.solidarity.tech/join-dso-request-1on1/embed"
 	allow="payment *"
 	style="width:100%;border:none;min-height:500px;"
 	title="Join DSO">
