@@ -1,5 +1,5 @@
 <svelte:head>
-	<script src="https://actionnetwork.org/widgets/v5/form/join-dso?format=js&source=widget"></script>
+	<script src="https://your-site.solidarity.tech/embed/v1.js" async></script>
 </svelte:head>
 
 <h3 style="text-align: left; padding-top: 20px;">
@@ -23,7 +23,10 @@
 	Fill out the form below to request a one-on-one meeting with an organizer:
 </h3>
 
-<link href="https://actionnetwork.org/css/style-embed-v3.css" rel="stylesheet" type="text/css" />
-<div id="can-form-area-join-dso" style="width: 100%">
-	<!-- this div is the target for our HTML insertion -->
-</div>
+<iframe
+	data-st-embed
+	src="https://democratic-socialists-of-america.solidarity.tech/join-dso-request-1on1"
+	allow="payment *"
+	style="width:100%;border:none;min-height:500px;"
+	title="Join DSO">
+</iframe>
